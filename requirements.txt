@@ -1,0 +1,14 @@
+# Core -- required.
+numpy>=1.24
+opencv-python>=4.8
+scipy>=1.10            # Hungarian assignment in the tracker
+
+# Default detector backend.
+mediapipe>=0.10.9
+
+# Optional: the higher-accuracy backend. Pulls torch (~2 GB).
+#   pip install ultralytics
+# ultralytics>=8.2.0
+
+# Dev.
+# pytest>=7.4
