@@ -1,6 +1,8 @@
 # Core -- required.
 numpy>=1.24
-opencv-python>=4.8
+opencv-python>=4.8,<5   # <5 is load-bearing: OpenCV 5.0 dropped the bundled
+                        # Haar cascade XMLs and the Caffe importer, which the
+                        # `haar` and `opencv_ssd` backends need.
 scipy>=1.10            # Hungarian assignment in the tracker
 
 # Default detector backend.
